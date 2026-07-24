@@ -30,6 +30,10 @@ yarn-error.log*
 dev.log
 dev.err.log
 
+# local workspace state
+.agents/
+.codex/
+
 # env files (can opt-in for committing if needed)
 .env*
 
@@ -42,3 +46,8 @@ next-env.d.ts
 /.wrangler/
 /outputs/
 /work/
+
+# release artifacts
+/release-stage/
+*.tar.gz
+*.zip
